@@ -1,7 +1,8 @@
 ---
 title: Personhood, Version Four
-subheading: Presentation of AI-enabled interactive shadow installation at MVR
-  Gallery, Ithaca.
+subheading: >-
+  Presentation of AI-enabled interactive shadow installation at MVR Gallery,
+  Ithaca.
 isDateRange: true
 date: 2026-04-25
 endDate: 2026-05-14
@@ -17,8 +18,8 @@ gallery:
   - mediaType: text
     textContent: >-
       Tracing its origins back to [2024](https://agawen.com/art/personhood),
-      Personhood (Version 4) debuts a new evolution for XJ’s interactive shadow
-      installation at Martha Van Rensselaer Gallery, Cornell University.
+      Personhood (Version 4) debuts a new evolution for Agawen’s interactive
+      shadow installation at Martha Van Rensselaer Gallery, Cornell University.
 
 
       This version of Personhood integrates a proprietary projection-mapping
