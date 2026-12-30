@@ -15,8 +15,8 @@ gallery:
     mediaUrl: https://media.agawen.com/news/has-breakfast/hascb-1.jpg
   - mediaType: text
     textContent: >-
-      XJ inaugurated [Helix Art Space](https://helixartspace.se/)’s [Creative
-      Breakfast
+      Agawen inaugurated [Helix Art Space](https://helixartspace.se/)’s
+      [Creative Breakfast
       series](https://has-creative-mornings-ai-creativity.confetti.events/) in
       Stockholm with an online talk exploring the role of emerging technologies
       within their art practice. Delivered remotely from London, the duo
@@ -28,8 +28,8 @@ gallery:
       tools.
 
 
-      The talk serves as a prelude for XJ’s forthcoming solo exhibition at Helix
-      Art Space, scheduled for March 2026.
+      The talk serves as a prelude for Agawen’s forthcoming solo exhibition at
+      Helix Art Space, scheduled for March 2026.
   - mediaType: image
     mediaUrl: https://media.agawen.com/news/has-breakfast/hascb-2.jpg
 ---
